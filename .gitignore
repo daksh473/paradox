@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Temp
+convert_to_notebook.py
+electricity_demand_forecasting_executed.ipynb
